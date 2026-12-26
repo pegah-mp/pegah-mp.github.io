@@ -22,7 +22,7 @@ Alongside research, I teach undergraduate mathematics at Penn State. I enjoy hel
 
 Before my PhD, I earned a bachelor's degree in mathematics with a minor in computer engineering at the [University of Tehran](https://ut.ac.ir/en).
 
-*I expect to complete my PhD in August 2027 and welcome conversations about postdoctoral and research scientist opportunities.*
+
 
 <div style="margin-top: 2rem;">
   <img
